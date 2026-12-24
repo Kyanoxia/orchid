@@ -2,7 +2,7 @@
 Gracefully connect your Bluesky account to any Discord channel
 
 > [!WARNING]
-> This is now hosted on [Tangled](tangled.org/kyanoxia.com/orchid).  This repository will be archived.  Please use the other one!
+> This is now hosted on https://tangled.org/kyanoxia.com/orchid.  This repository will be archived.  Please use the other one!
 
 <sup>currently limited to non-nsfw until May 1 2025</sup>
 
