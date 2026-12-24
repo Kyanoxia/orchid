@@ -1,6 +1,9 @@
 ﻿# Orchid
 Gracefully connect your Bluesky account to any Discord channel
 
+> [!WARNING]
+> This is now hosted on [Tangled](tangled.org/kyanoxia.com/orchid).  This repository will be archived.  Please use the other one!
+
 <sup>currently limited to non-nsfw until May 1 2025</sup>
 
 <img src="https://github.com/Kyanoxia/orchid/blob/main/assets/SocialHero.png" alt="orchid banner" width="100%"/>
